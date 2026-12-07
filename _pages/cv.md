@@ -65,12 +65,6 @@ Working Papers
 7. "Major Choice with Priority-Determined Positions." Sole-authored.
 8. "Reputational Attribution, Retention, and Expert Communication." Sole-authored.
 
-Conference Presentations
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-
 Teaching
 ======
   <ul>{% for post in site.teaching reversed %}

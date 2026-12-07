@@ -65,12 +65,6 @@ author: zh
 7. "Major Choice with Priority-Determined Positions." 独作。
 8. "Reputational Attribution, Retention, and Expert Communication." 独作。
 
-会议报告
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-
 教学经历
 ======
   <ul>{% for post in site.teaching reversed %}
