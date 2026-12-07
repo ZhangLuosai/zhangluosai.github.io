@@ -66,6 +66,11 @@ layout: single-zh
 - **Reputational Attribution, Retention, and Expert Communication.**  
   独作。工作论文。
 
+近期会议报告
+======
+
+- 2026年12月5日，在长沙中南大学第六届战略与创业微观基础学术会议暨第一届中国信息经济学会数智战略与创业专业委员会年会报告独作论文 [Paying to Compete: Knowledge Contributions and Reuse on AI Platforms](/talks/2026-12-05-paying-to-compete-mse-dise)。
+
 科研项目
 ======
 

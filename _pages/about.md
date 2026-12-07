@@ -66,6 +66,11 @@ Working Papers and Papers Under Review
 - **Reputational Attribution, Retention, and Expert Communication.**  
   Sole-authored working paper.
 
+Recent Conference Presentation
+======
+
+- December 5, 2026: [Paying to Compete: Knowledge Contributions and Reuse on AI Platforms](/talks/2026-12-05-paying-to-compete-mse-dise), MSE 2026 & DISE 2026, Central South University, Changsha.
+
 Research Grants
 ======
 
