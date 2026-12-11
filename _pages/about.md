@@ -74,13 +74,13 @@ Recent Conference Presentation
 Research Grants
 ======
 
-- **China Postdoctoral Science Foundation, General Program (80th Round)**, December 2026. Principal Investigator (Grant No. 2026M802012).  
+- **China Postdoctoral Science Foundation, General Program (80th Round)**, December 2026. Principal Investigator. [Award certificate (redacted PDF)](/files/CPSF-80th-Round-Certificate-Redacted.pdf).  
   *Dynamic Matching Theory with Commitment Mechanisms*  
   This project asks why matching arrangements that benefit participants upfront may unravel if they can exit or rematch later, and which revisions should require consent to protect outstanding commitments. A related working-paper draft shows that, in a multiperiod matching model, retaining a party's consent right can change the eventual matching even after that party has completed all of its own matches.
 
 - **Principal Investigator**, Shandong Postdoctoral Innovation Talent Program (Seed Program)  
   *Stability–Efficiency Trade-offs in Dynamic Employment Matching: The Role of Strategic Commitment and Legal Regulation*  
-  Grant No. SDZZ-SH-20201012, September 2025–September 2027.
+  September 2025–September 2027.
 
   ---
 
