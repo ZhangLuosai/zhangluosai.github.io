@@ -74,7 +74,7 @@ Recent Conference Presentation
 Research Grants
 ======
 
-- **China Postdoctoral Science Foundation, General Program (80th Round)**, 2026. Principal Investigator (provisionally selected).  
+- **China Postdoctoral Science Foundation, General Program (80th Round)**, December 2026. Principal Investigator (Grant No. 2026M802012).  
   *Dynamic Matching Theory with Commitment Mechanisms*  
   This project asks why matching arrangements that benefit participants upfront may unravel if they can exit or rematch later, and which revisions should require consent to protect outstanding commitments. A related working-paper draft shows that, in a multiperiod matching model, retaining a party's consent right can change the eventual matching even after that party has completed all of its own matches.
 

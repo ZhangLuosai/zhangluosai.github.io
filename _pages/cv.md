@@ -73,7 +73,7 @@ Teaching
 
 Grants and Funding
 ======
-* **China Postdoctoral Science Foundation, General Program (80th Round)**, 2026. Principal Investigator (provisionally selected).
+* **China Postdoctoral Science Foundation, General Program (80th Round)**, December 2026. Principal Investigator (Grant No. 2026M802012).
   * Project: "Dynamic Matching Theory with Commitment Mechanisms"
 * **Shandong Postdoctoral Innovation Talent Program (Seed Program)** (Grant No. SDZZ-SH-20201012), 2025.9 – 2027.9
   * Project: "Stability–Efficiency Trade-offs in Dynamic Employment Matching: The Role of Strategic Commitment and Legal Regulation"
