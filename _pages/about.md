@@ -66,8 +66,10 @@ Working Papers and Papers Under Review
 - **Reputational Attribution, Retention, and Expert Communication.**  
   Sole-authored working paper.
 
-Recent Conference Presentation
+Recent Conference Presentations
 ======
+
+- December 12, 2026: [Instantaneous Stability and the Dynamic Matchmaker Game](/talks/2026-12-12-instantaneous-stability-nanjing), 5th Jiangsu Young Economists Forum, Nanjing Agricultural University. Selected for presentation.
 
 - December 5, 2026: [Paying to Compete: Knowledge Contributions and Reuse on AI Platforms](/talks/2026-12-05-paying-to-compete-mse-dise), MSE 2026 & DISE 2026, Central South University, Changsha.
 

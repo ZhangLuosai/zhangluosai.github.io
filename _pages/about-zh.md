@@ -69,6 +69,8 @@ layout: single-zh
 近期会议报告
 ======
 
+- 2026年12月12日，与 Sambuddha Ghosh 合作的论文 [Instantaneous Stability and the Dynamic Matchmaker Game](/talks/2026-12-12-instantaneous-stability-nanjing) 入选南京农业大学第五届江苏青年经济学者论坛分论坛报告。
+
 - 2026年12月5日，在长沙中南大学第六届战略与创业微观基础学术会议暨第一届中国信息经济学会数智战略与创业专业委员会年会报告独作论文 [Paying to Compete: Knowledge Contributions and Reuse on AI Platforms](/talks/2026-12-05-paying-to-compete-mse-dise)。
 
 科研项目
