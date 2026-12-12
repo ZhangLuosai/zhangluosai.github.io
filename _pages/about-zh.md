@@ -60,7 +60,7 @@ layout: single-zh
 - **School Choice with Positional Contest.**  
   合作者：张永超。工作论文。
 
-- **Major Choice with Priority-Determined Positions.**  
+- **Major Assignment with Priority-Determined Positions.**  
   独作。工作论文。
 
 - **Reputational Attribution, Retention, and Expert Communication.**  

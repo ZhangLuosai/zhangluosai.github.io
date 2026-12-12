@@ -8,4 +8,4 @@ date: 2025-11-15
 location: "Shanghai, China"
 ---
 
-Joint work with Jiaqi Zheng, presented at the PhD (Postdoctoral) and Young Scholars Forum in Theoretical and Applied Economics, Shanghai University of International Business and Economics, November 15, 2025.
+Joint work with Jie Zheng, presented at the PhD (Postdoctoral) and Young Scholars Forum in Theoretical and Applied Economics, Shanghai University of International Business and Economics, November 15, 2025.

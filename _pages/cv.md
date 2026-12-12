@@ -62,7 +62,7 @@ Working Papers
 4. "Strategic Commitment and Consent Rights in Dynamic Matching."
 5. "Paying to Compete: Knowledge Contributions and Reuse on AI Platforms." Sole-authored.
 6. "School Choice with Positional Contest," with Y. Zhang.
-7. "Major Choice with Priority-Determined Positions." Sole-authored.
+7. "Major Assignment with Priority-Determined Positions." Sole-authored.
 8. "Reputational Attribution, Retention, and Expert Communication." Sole-authored.
 
 Teaching

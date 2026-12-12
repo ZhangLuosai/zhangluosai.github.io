@@ -60,7 +60,7 @@ Working Papers and Papers Under Review
 - **School Choice with Positional Contest.**  
   With Y. Zhang. Working paper.
 
-- **Major Choice with Priority-Determined Positions.**  
+- **Major Assignment with Priority-Determined Positions.**  
   Sole-authored working paper.
 
 - **Reputational Attribution, Retention, and Expert Communication.**  
