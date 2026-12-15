@@ -84,16 +84,13 @@ layout: single-zh
   </li>
 </ul>
 
-## 近期会议报告
+## 会议预告
 
 <ul class="home-records" role="list">
   <li>
-    <p class="home-record__title"><a href="/talks/2026-12-12-instantaneous-stability-nanjing">Instantaneous Stability and the Dynamic Matchmaker Game</a></p>
-    <p class="home-record__meta"><time datetime="2026-12-12">2026 年 12 月 12 日</time> · 南京农业大学第五届江苏青年经济学者论坛 · 与 Sambuddha Ghosh 合作，入选分论坛报告。</p>
-  </li>
-  <li>
-    <p class="home-record__title"><a href="/talks/2026-12-05-paying-to-compete-mse-dise">Paying to Compete: Knowledge Contributions and Reuse on AI Platforms</a></p>
-    <p class="home-record__meta"><time datetime="2026-12-05">2026 年 12 月 5 日</time> · 长沙中南大学，第六届战略与创业微观基础学术会议暨第一届中国信息经济学会数智战略与创业专业委员会年会 · 独作论文报告。</p>
+    <p class="home-record__title">中国青年经济学家联谊会（YES）北京论坛（2026）</p>
+    <p class="home-record__meta"><time datetime="2026-12-27">2026 年 12 月 27 日</time> · 北京，首都经济贸易大学（花乡校区）。</p>
+    <p class="home-record__detail">与 Sambuddha Ghosh 合作的论文 <em>Instantaneous Stability and the Dynamic Matchmaker Game</em> 入选平行论坛，汇报安排待确认。</p>
   </li>
 </ul>
 
