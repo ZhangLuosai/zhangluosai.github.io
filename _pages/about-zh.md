@@ -105,7 +105,7 @@ layout: single-zh
   </li>
   <li>
     <p class="home-record__title">动态就业匹配中的稳定性-效率权衡：策略承诺与法律规制的作用</p>
-    <p class="home-record__meta">山东省博士后创新人才计划项目（种子计划） · 2025 年 9 月至 2027 年 9 月 · 主持</p>
+    <p class="home-record__meta">山东省博士后创新人才计划项目（种子计划） · 2025 年 9 月至 2027 年 9 月 · 项目负责人</p>
   </li>
 </ul>
 
