@@ -84,16 +84,13 @@ My research has been published in *Mathematical Social Sciences*, *Economics Let
   </li>
 </ul>
 
-## Recent Conference Presentations
+## Upcoming Conferences
 
 <ul class="home-records" role="list">
   <li>
-    <p class="home-record__title"><a href="/talks/2026-12-12-instantaneous-stability-nanjing">Instantaneous Stability and the Dynamic Matchmaker Game</a></p>
-    <p class="home-record__meta"><time datetime="2026-12-12">December 12, 2026</time> · 5th Jiangsu Young Economists Forum, Nanjing Agricultural University · Selected for presentation.</p>
-  </li>
-  <li>
-    <p class="home-record__title"><a href="/talks/2026-12-05-paying-to-compete-mse-dise">Paying to Compete: Knowledge Contributions and Reuse on AI Platforms</a></p>
-    <p class="home-record__meta"><time datetime="2026-12-05">December 5, 2026</time> · MSE 2026 &amp; DISE 2026, Central South University, Changsha.</p>
+    <p class="home-record__title">YES Beijing Forum 2026</p>
+    <p class="home-record__meta"><time datetime="2026-12-27">December 27, 2026</time> · Capital University of Economics and Business, Beijing.</p>
+    <p class="home-record__detail"><em>Instantaneous Stability and the Dynamic Matchmaker Game</em> (with Sambuddha Ghosh) was selected for a parallel session. Presentation arrangements are pending.</p>
   </li>
 </ul>
 
