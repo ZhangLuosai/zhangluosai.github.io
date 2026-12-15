@@ -99,7 +99,7 @@ layout: single-zh
 <ul class="home-records" role="list">
   <li>
     <p class="home-record__title">带承诺机制的动态匹配理论研究</p>
-    <p class="home-record__meta">中国博士后科学基金第 80 批面上资助 · 2026 年 12 月 · 项目负责人</p>
+    <p class="home-record__meta">中国博士后科学基金第 80 批面上资助 · 2026 年 12 月获资助 · 项目负责人</p>
     <p class="home-record__detail">本项目研究事前对各方有利的匹配安排为何会因事后退出或改配而无法维持，以及哪些修订需要征得相关方同意，才能保护尚未履行的承诺。相关工作论文已形成初稿。模型显示，即使一方已经完成自身的匹配，保留其同意权仍可能改变后续的匹配结果。</p>
     <p class="home-record__links"><a href="/files/CPSF-80th-Round-Certificate-Redacted.pdf">资助证书（脱敏版 PDF）</a></p>
   </li>
