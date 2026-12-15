@@ -99,7 +99,7 @@ My research has been published in *Mathematical Social Sciences*, *Economics Let
 <ul class="home-records" role="list">
   <li>
     <p class="home-record__title">Dynamic Matching Theory with Commitment Mechanisms</p>
-    <p class="home-record__meta">China Postdoctoral Science Foundation, General Program (80th Round) · December 2026 · Principal Investigator</p>
+    <p class="home-record__meta">China Postdoctoral Science Foundation, General Program (80th Round) · Awarded December 2026 · Principal Investigator</p>
     <p class="home-record__detail">This project asks why matching arrangements that benefit participants upfront may unravel if they can exit or rematch later, and which revisions should require consent to protect outstanding commitments. A related working-paper draft shows that, in a multiperiod matching model, retaining a party's consent right can change the eventual matching even after that party has completed all of its own matches.</p>
     <p class="home-record__links"><a href="/files/CPSF-80th-Round-Certificate-Redacted.pdf">Award certificate (redacted PDF)</a></p>
   </li>
