@@ -73,11 +73,11 @@ Teaching
 
 Grants and Funding
 ======
-* **China Postdoctoral Science Foundation, General Program (80th Round)**, December 2026. Principal Investigator. [Award certificate (redacted PDF)](/files/CPSF-80th-Round-Certificate-Redacted.pdf).
-  * Project: "Dynamic Matching Theory with Commitment Mechanisms"
-* **Shandong Postdoctoral Innovation Talent Program (Seed Program)**, 2025.9 – 2027.9
-  * Project: "Stability–Efficiency Trade-offs in Dynamic Employment Matching: The Role of Strategic Commitment and Legal Regulation"
-  * Role: Principal Investigator
+* **Dynamic Matching Theory with Commitment Mechanisms**
+  * China Postdoctoral Science Foundation, General Program (80th Round) · Awarded December 2026 · Principal Investigator
+  * [Award certificate (redacted PDF)](/files/CPSF-80th-Round-Certificate-Redacted.pdf)
+* **Stability–Efficiency Trade-offs in Dynamic Employment Matching: The Role of Strategic Commitment and Legal Regulation**
+  * Shandong Postdoctoral Innovation Talent Program (Seed Program) · September 2025–September 2027 · Principal Investigator
 
 Service and leadership
 ======
